@@ -9,7 +9,7 @@
             "description": "3D Grass base textures (5 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.3d_grass-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.3d_grass-0.7.spkg",
             "sha256": "d7683b9d82229be9a1a6fcd57efb7537b9296b4bdc28ce492ee096d3000cbaf3"
         },
         {
@@ -20,7 +20,7 @@
             "description": "Abstract base textures (50 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.abstract-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.abstract-0.7.spkg",
             "sha256": "64f3be7ae3dc39a8e0873788f822de45b9d466a56216ab252072b4492490dc9b"
         },
         {
@@ -31,7 +31,7 @@
             "description": "Abstract2 base textures (2 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.abstract2-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.abstract2-0.7.spkg",
             "sha256": "6df9730f206581357965a38e6adc5b59303148f7370115401c553e858b0c3232"
         },
         {
@@ -42,7 +42,7 @@
             "description": "Animal base textures (24 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.animal-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.animal-0.7.spkg",
             "sha256": "7abe278ac93afffa591ab2f312c8cfb36bdcbd19c4921ebd45168e62ecacac8e"
         },
         {
@@ -53,7 +53,7 @@
             "description": "Asphalt base textures (3 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.asphalt-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.asphalt-0.7.spkg",
             "sha256": "aa9a249c60b2f52c574b20391b96ea30fb6c6670550b637120c59a755d68338e"
         },
         {
@@ -64,7 +64,7 @@
             "description": "Black Asphalt base textures (10 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.black_asphalt-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.black_asphalt-0.7.spkg",
             "sha256": "91565b43ea194fd3fc5bef04915b9fe9e74fa2b0a066e2bfe5e00d9712b99087"
         },
         {
@@ -75,7 +75,7 @@
             "description": "blockout base textures (68 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.blockout-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.blockout-0.7.spkg",
             "sha256": "fece870dea45c54bb5968298308bce99d4aa6fc6581bc76e2e4374dffe979d99"
         },
         {
@@ -86,7 +86,7 @@
             "description": "BlueNebula base textures (8 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.bluenebula-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.bluenebula-0.7.spkg",
             "sha256": "495dacddb09f3976fa80bef9abc43e74f557f9f976bcf5baa375f65a36a05030"
         },
         {
@@ -97,7 +97,7 @@
             "description": "BlueRoofs base textures (8 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.blueroofs-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.blueroofs-0.7.spkg",
             "sha256": "c893a9849f555fd78d5ee0265798f4383b7fd23b7426388b1833c991bf38512c"
         },
         {
@@ -108,7 +108,7 @@
             "description": "Box base textures (24 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.box-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.box-0.7.spkg",
             "sha256": "99933538180fbed1c3e7d9c0522409f93f9c0a878dea2219d3a82df8711190fd"
         },
         {
@@ -119,7 +119,7 @@
             "description": "Brick base textures (20 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.brick-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.brick-0.7.spkg",
             "sha256": "4a80767adbe5886a3c77052f1f08e5265a5f9cdb2bee4ea5d460201523613b9d"
         },
         {
@@ -130,7 +130,7 @@
             "description": "Brick2 base textures (7 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.brick2-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.brick2-0.7.spkg",
             "sha256": "cd815e7dc759e3cb06e17cd7580525f93467e14186c5ef1edd3853f4eddc34fd"
         },
         {
@@ -141,7 +141,7 @@
             "description": "Brick Version base textures (20 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.brick_version-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.brick_version-0.7.spkg",
             "sha256": "8f53bd782ce75e0babf35a66df2851237f34651d688cf8528a91704fe5fd31e7"
         },
         {
@@ -152,7 +152,7 @@
             "description": "Bricks base textures (25 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.bricks-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.bricks-0.7.spkg",
             "sha256": "3d1d8ba24c0537add7b0a7cc3ea3c3efc2710d017e3a7bf6da41216d7eb27e03"
         },
         {
@@ -163,7 +163,7 @@
             "description": "BrownRoofs base textures (8 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.brownroofs-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.brownroofs-0.7.spkg",
             "sha256": "a18f07efbd1f0a1cf6ac3d220488554d188ee9a6d0994aa7606c4bffabbf71ad"
         },
         {
@@ -174,7 +174,7 @@
             "description": "BrushedAluminum base textures (10 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.brushedaluminum-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.brushedaluminum-0.7.spkg",
             "sha256": "87c47dbd7b4067611abdaecfa0f2e67ae760d702b4692d5fcb0aceb6bd98655e"
         },
         {
@@ -185,7 +185,7 @@
             "description": "Building base textures (62 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.building-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.building-0.7.spkg",
             "sha256": "124b2c32828174600906d2b2bce40e95ed7efc993d09d9ca01ef5a571cb4294a"
         },
         {
@@ -196,7 +196,7 @@
             "description": "BumpySky base textures (12 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.bumpysky-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.bumpysky-0.7.spkg",
             "sha256": "e5c2f21f96291acb2facb00ba2aa234148fbcbaf0651733975620bce449b6197"
         },
         {
@@ -207,7 +207,7 @@
             "description": "CartoonGrass base textures (10 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.cartoongrass-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.cartoongrass-0.7.spkg",
             "sha256": "8e0bbc94d784003e847a146d74c825936eaa9963ac89d4d16c3d2f288eafd840"
         },
         {
@@ -218,7 +218,7 @@
             "description": "CheckerTiles base textures (12 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.checkertiles-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.checkertiles-0.7.spkg",
             "sha256": "13dd30e710ae1f925f5c868f3a25e6c9b5872b3acf3372182bb9fb4a1a1861ff"
         },
         {
@@ -229,7 +229,7 @@
             "description": "Cloth base textures (24 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.cloth-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.cloth-0.7.spkg",
             "sha256": "506181dd6f54bc0ec8bbdacfcb005a3e651d0971c2395487637f91a4c732a01e"
         },
         {
@@ -240,7 +240,7 @@
             "description": "CloudySky base textures (12 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.cloudysky-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.cloudysky-0.7.spkg",
             "sha256": "43a0351c70c50709a21df1e142f620e747641f148dcb3aaf660ef5c3065e86ad"
         },
         {
@@ -251,7 +251,7 @@
             "description": "Colors base textures (1 texture).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.colors-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.colors-0.7.spkg",
             "sha256": "c18e55c5fe9b745f546fa7053524b74eff6b60e4f02490abc5eaaf0f00fbd7e4"
         },
         {
@@ -262,7 +262,7 @@
             "description": "Concrete base textures (8 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.concrete-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.concrete-0.7.spkg",
             "sha256": "4848979bb328663988ea56ad71cdc7d3ae0bf049dfd6ba43a2d671b3f81f9e1a"
         },
         {
@@ -273,7 +273,7 @@
             "description": "Concrete2 base textures (8 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.concrete2-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.concrete2-0.7.spkg",
             "sha256": "52657b297d4c460cd661501b6424032b7222590e8ee8a456be74db1a0537ebe3"
         },
         {
@@ -284,7 +284,7 @@
             "description": "Crate Factory base textures (10 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.crate_factory-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.crate_factory-0.7.spkg",
             "sha256": "44b007721ef88f242789447eba01c584cc2913549862a41333368afaa9bd2b32"
         },
         {
@@ -295,7 +295,7 @@
             "description": "Crystal base textures (4 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.crystal-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.crystal-0.7.spkg",
             "sha256": "0a4f0c389049bc45323bedeffee2b26c72aaf7292459ab40326bf39c50ae0f71"
         },
         {
@@ -306,7 +306,7 @@
             "description": "DiamondPlate base textures (5 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.diamondplate-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.diamondplate-0.7.spkg",
             "sha256": "1d94709b659bc602190e6bd4a7a76f38f35eaec1d7f58884ec43b7115c027ed0"
         },
         {
@@ -317,7 +317,7 @@
             "description": "DiamondTiles base textures (54 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.diamondtiles-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.diamondtiles-0.7.spkg",
             "sha256": "f92afc3c318f46bd8aa2d03efe79e5dd30a92fbebdd9b4943a64310866f53842"
         },
         {
@@ -328,7 +328,7 @@
             "description": "Dirt base textures (20 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.dirt-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.dirt-0.7.spkg",
             "sha256": "6ede678a4d2c48513ab1ce86ad35e1e9557f2c46d5e6fff32d55301cb1ced2a5"
         },
         {
@@ -339,7 +339,7 @@
             "description": "Dirt2 base textures (4 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.dirt2-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.dirt2-0.7.spkg",
             "sha256": "9a8ff300b5a4bcc8037c5b2027121eb0ca56ff5a61e6c2024edc2731d5c55832"
         },
         {
@@ -350,7 +350,7 @@
             "description": "DNA Lavalamp base textures (5 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.dna_lavalamp-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.dna_lavalamp-0.7.spkg",
             "sha256": "1bfbf67d33242ce5abd804e99605eacfa44d71ba34c336b32b186f9efcc504ba"
         },
         {
@@ -361,7 +361,7 @@
             "description": "Electricity base textures (10 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.electricity-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.electricity-0.7.spkg",
             "sha256": "8f7146a89dc6075e28e480a55e117b449e61c17095e7a807a23149133b43b88a"
         },
         {
@@ -372,7 +372,7 @@
             "description": "Elements base textures (24 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.elements-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.elements-0.7.spkg",
             "sha256": "eb5c3f7a20fb2f2e06a0cab17a3258521d286bc09e28dfea115febbb3ea2b559"
         },
         {
@@ -383,7 +383,7 @@
             "description": "Elements2 base textures (24 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.elements2-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.elements2-0.7.spkg",
             "sha256": "375d20947df42635fd4f5e592be93e9799a415406ea6b9fea29b6beb8b938f42"
         },
         {
@@ -394,7 +394,7 @@
             "description": "Elements3 base textures (12 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.elements3-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.elements3-0.7.spkg",
             "sha256": "60611fd539fd6e3c0c8451b8a6f2c77e64248ad4f56a7908fb1c4b68f62dc5b2"
         },
         {
@@ -405,7 +405,7 @@
             "description": "Explosion base textures (10 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.explosion-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.explosion-0.7.spkg",
             "sha256": "a242bacefe4c02ebbb365f167a138df93613a6c906f19d2fe4b2179d6e932a20"
         },
         {
@@ -416,7 +416,7 @@
             "description": "Extracted base textures (2 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.extracted-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.extracted-0.7.spkg",
             "sha256": "0cb6f643034eaa8044feb3dd610262dc539f27978c4a3d4fec996058219bf529"
         },
         {
@@ -427,7 +427,7 @@
             "description": "Fabric base textures (7 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.fabric-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.fabric-0.7.spkg",
             "sha256": "ca79bf8fae90dc8248fca5a73d79d74cc30e857ee3c20ce4ea57e8b18f7fa993"
         },
         {
@@ -438,7 +438,7 @@
             "description": "FadingSky base textures (12 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.fadingsky-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.fadingsky-0.7.spkg",
             "sha256": "712bfc189eca2bc922113bed98ce2272190e4f292505f43989d1ceeb8e49ebb4"
         },
         {
@@ -449,7 +449,7 @@
             "description": "Fire base textures (8 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.fire-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.fire-0.7.spkg",
             "sha256": "bfa84d8396d8577efa666ee0b03d2ac914ca408f2173d2f3fa49d395685a1fd7"
         },
         {
@@ -460,7 +460,7 @@
             "description": "Floor base textures (8 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.floor-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.floor-0.7.spkg",
             "sha256": "9a4ef4c1f1e7af298bb83555c6f3c27f518bebe3e6c9b46d424a3b0b55a554eb"
         },
         {
@@ -471,7 +471,7 @@
             "description": "Fluid base textures (4 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.fluid-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.fluid-0.7.spkg",
             "sha256": "8d50739c31f16476b495b2d40918f0f5024d172fc2e9a6db6c10bf5b33253fef"
         },
         {
@@ -482,7 +482,7 @@
             "description": "Foliage base textures (9 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.foliage-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.foliage-0.7.spkg",
             "sha256": "40030ec297dc85d7251caaa5c157748758c778110452d687905f379305168f3c"
         },
         {
@@ -493,7 +493,7 @@
             "description": "FuzzySky base textures (12 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.fuzzysky-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.fuzzysky-0.7.spkg",
             "sha256": "d7a70f23884f7f3c30d2a28bb9c4d653e3f9a846a6fe438f0855586db2dbc17d"
         },
         {
@@ -504,7 +504,7 @@
             "description": "Gem base textures (24 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.gem-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.gem-0.7.spkg",
             "sha256": "328cff5f351b550ec09e156f5c4a172fea83de938dfef2bc0f9a05639e1507b8"
         },
         {
@@ -515,7 +515,7 @@
             "description": "GradientSky base textures (12 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.gradientsky-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.gradientsky-0.7.spkg",
             "sha256": "4df9323e4dfcbc36adce6a4c489d9cfc21740b652da8ff03ab5048de30bae57f"
         },
         {
@@ -526,7 +526,7 @@
             "description": "Grass base textures (34 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.grass-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.grass-0.7.spkg",
             "sha256": "f8893a99e42698e4b9c62b7e658563ae4ebe51066d67423b06db07863619879d"
         },
         {
@@ -537,7 +537,7 @@
             "description": "Grass2 base textures (10 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.grass2-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.grass2-0.7.spkg",
             "sha256": "044465a3553cc6b81e22ee8814518d44e11062f25a072506d00942f6c32d9e03"
         },
         {
@@ -548,7 +548,7 @@
             "description": "Grating base textures (24 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.grating-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.grating-0.7.spkg",
             "sha256": "67355d891d2a3780f34fd523554771eacf6c38bc56d08d79a3fada4f33b6d544"
         },
         {
@@ -559,7 +559,7 @@
             "description": "GrayRoofs base textures (8 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.grayroofs-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.grayroofs-0.7.spkg",
             "sha256": "89c0071eaed7edd017eb0f5b761d1b9eb6327d1e21e6671a623c53f1ea58c746"
         },
         {
@@ -570,7 +570,7 @@
             "description": "GreenNebula base textures (8 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.greennebula-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.greennebula-0.7.spkg",
             "sha256": "c8bb53cffe3ea1b6c040da1c878bd0b7d37e308cf0d5603074a867cf42ac63db"
         },
         {
@@ -581,7 +581,7 @@
             "description": "Ground base textures (24 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.ground-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.ground-0.7.spkg",
             "sha256": "f136f1703205d7359dfe5a53cebec5ffa12dd1547fee31729cf0c373722e23ba"
         },
         {
@@ -592,7 +592,7 @@
             "description": "Ground2 base textures (12 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.ground2-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.ground2-0.7.spkg",
             "sha256": "f9c567e82246a5833781e4b950842aca4dd063a6183673c6e0e08b46789a1864"
         },
         {
@@ -603,7 +603,7 @@
             "description": "HazardStripes base textures (10 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.hazardstripes-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.hazardstripes-0.7.spkg",
             "sha256": "cd6fea5a3def602724ebd5744b4cadbd6f7de89882259c9ed24052156b93fd02"
         },
         {
@@ -614,7 +614,7 @@
             "description": "HolidayDesigns base textures (12 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.holidaydesigns-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.holidaydesigns-0.7.spkg",
             "sha256": "c8b22f91c49e871fa6573acb1f175b55807be4303f8dd944f996db8f36ea84a8"
         },
         {
@@ -625,7 +625,7 @@
             "description": "HolidayElements base textures (15 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.holidayelements-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.holidayelements-0.7.spkg",
             "sha256": "db641f469dac0f125e3ed0e11970240d1c7b89f8f8b6b14477497be8b40beed9"
         },
         {
@@ -636,7 +636,7 @@
             "description": "HolidayMetal base textures (12 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.holidaymetal-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.holidaymetal-0.7.spkg",
             "sha256": "3d4ce418f3ecc102c0e16fff178905b3a250283c0ba2eda061458fe714be0fd1"
         },
         {
@@ -647,7 +647,7 @@
             "description": "HolidayTrees base textures (11 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.holidaytrees-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.holidaytrees-0.7.spkg",
             "sha256": "239c1e292fe68a1c6f1480d27abad3bf8242100917f07ad77006495efa17b015"
         },
         {
@@ -658,7 +658,7 @@
             "description": "Ice base textures (8 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.ice-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.ice-0.7.spkg",
             "sha256": "c35a0d11f0ce670bc9f259f3f1dc117eed7dc7894ce3c5f23820be83902877af"
         },
         {
@@ -669,7 +669,7 @@
             "description": "LavaGlow base textures (10 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.lavaglow-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.lavaglow-0.7.spkg",
             "sha256": "680576b3a1d85c51eef73e4c969f7c2b7cb856dd5516c994f1677b36e5563b94"
         },
         {
@@ -680,7 +680,7 @@
             "description": "Liquids base textures (48 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.liquids-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.liquids-0.7.spkg",
             "sha256": "718f87a5fc934958b35b077d599e2d6d872f6aae5aca9128887914d99735b8ea"
         },
         {
@@ -691,7 +691,7 @@
             "description": "Metal base textures (42 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.metal-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.metal-0.7.spkg",
             "sha256": "a8c37aed4cdc62f4fb478a5e0858df911c07a31b94ac74574f506878f7a32fbf"
         },
         {
@@ -702,7 +702,7 @@
             "description": "Metal2 base textures (24 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.metal2-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.metal2-0.7.spkg",
             "sha256": "6c284632d4b62e3f76e8f15bf874d717ab0618e0853fcb3b069272091e985640"
         },
         {
@@ -713,7 +713,7 @@
             "description": "Metal3 base textures (9 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.metal3-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.metal3-0.7.spkg",
             "sha256": "ef8507aedaaecf6c09fb8943aea05747bf87500fdeb9a4271b1714125307be54"
         },
         {
@@ -724,7 +724,7 @@
             "description": "Metal4 base textures (5 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.metal4-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.metal4-0.7.spkg",
             "sha256": "198c352cd7ea235f721b060233d52e0afb91fe165e809170d14673adc868dd44"
         },
         {
@@ -735,7 +735,7 @@
             "description": "Misc base textures (140 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.misc-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.misc-0.7.spkg",
             "sha256": "210cd6e31bd78456eea063a2eeb77290296f2c3098be55c9190e4ccd5d3bb3d6"
         },
         {
@@ -746,7 +746,7 @@
             "description": "MoreRoughWood base textures (15 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.moreroughwood-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.moreroughwood-0.7.spkg",
             "sha256": "6f79a2f6acd34bf881c6de299db4c5b911e0dc1b7ac6a900e4866f09c5e34fd2"
         },
         {
@@ -757,7 +757,7 @@
             "description": "Neon base textures (26 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.neon-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.neon-0.7.spkg",
             "sha256": "b1c205c5f7391c7d662daf1bbcd5a5faca468ad4c420d1a8e300ddccd8961aff"
         },
         {
@@ -768,7 +768,7 @@
             "description": "OldWoodPanel base textures (10 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.oldwoodpanel-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.oldwoodpanel-0.7.spkg",
             "sha256": "8e7e87bed5fd9f1820924dc4ae346f7f4a9daf511a7db2192f95b68a2bc1d854"
         },
         {
@@ -779,7 +779,7 @@
             "description": "Organic base textures (12 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.organic-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.organic-0.7.spkg",
             "sha256": "7a8ea186934502aa3dd0c465e9b074ffc84f883dafe4efc91493c211365e723b"
         },
         {
@@ -790,7 +790,7 @@
             "description": "Paper base textures (33 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.paper-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.paper-0.7.spkg",
             "sha256": "455bc17215dbe935e6554e341d2251f602946aef71b2f0a57825d13e96f83a7f"
         },
         {
@@ -801,7 +801,7 @@
             "description": "Parchment base textures (4 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.parchment-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.parchment-0.7.spkg",
             "sha256": "1c4c3e2540cbdbf40244699caf94b286fbb7c23b0146f614ba3b22868642fc46"
         },
         {
@@ -812,7 +812,7 @@
             "description": "ParquetRough base textures (10 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.parquetrough-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.parquetrough-0.7.spkg",
             "sha256": "0ac3909ea4714fa741656b21f8dbb7326582ace09cddbd6502770dd3ee794d7a"
         },
         {
@@ -823,7 +823,7 @@
             "description": "Pattern base textures (4 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.pattern-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.pattern-0.7.spkg",
             "sha256": "2083d8ccfce4b2c23de3b18d61486f57bb31e29954f882e2034d467049c045f0"
         },
         {
@@ -834,7 +834,7 @@
             "description": "Pattern2 base textures (5 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.pattern2-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.pattern2-0.7.spkg",
             "sha256": "5cce2fcb0ce75c7725dd69afc432b5aa1049ebdd1ead63db92e5e93445ff29b5"
         },
         {
@@ -845,7 +845,7 @@
             "description": "Pebbles base textures (24 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.pebbles-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.pebbles-0.7.spkg",
             "sha256": "a02b4825a890c9b00692056f4fd36518c5aa6249f7a2678e22e9e4d5c5a980dc"
         },
         {
@@ -856,7 +856,7 @@
             "description": "Plant base textures (24 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.plant-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.plant-0.7.spkg",
             "sha256": "f6b14dbbaf9c341455526276fb86779c4aed2cee3a19328194da2830a28b229b"
         },
         {
@@ -867,7 +867,7 @@
             "description": "Plaster base textures (20 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.plaster-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.plaster-0.7.spkg",
             "sha256": "3e88bd3be68d53842aaf3de12d54bd005e04c7df880cc24c967114fc5202a263"
         },
         {
@@ -878,7 +878,7 @@
             "description": "PuffySky base textures (12 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.puffysky-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.puffysky-0.7.spkg",
             "sha256": "b5ecb310d9590b14e74210578e4b96b9ae8b64b17d7ab4960f3a8ae9dd4c302c"
         },
         {
@@ -889,7 +889,7 @@
             "description": "PurpleNebula base textures (8 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.purplenebula-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.purplenebula-0.7.spkg",
             "sha256": "65a3de90a6d17238de2a22c9a186f8b651deb6e1d2234e7d1d27977548baea72"
         },
         {
@@ -900,7 +900,7 @@
             "description": "RectangleTiles base textures (6 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.rectangletiles-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.rectangletiles-0.7.spkg",
             "sha256": "07746fbd3e0e0a4ec8778db4e89fbaa2b3350b814098095e46bd6147d7ca6aba"
         },
         {
@@ -911,7 +911,7 @@
             "description": "RedRoofs base textures (8 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.redroofs-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.redroofs-0.7.spkg",
             "sha256": "4df609855fd86116e2f66b645866d5add05fab87e0afcb6c401994fc8e53dbed"
         },
         {
@@ -922,7 +922,7 @@
             "description": "Road Texture base textures (5 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.road_texture-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.road_texture-0.7.spkg",
             "sha256": "95d16691be237cb614ff40ff36bafe55d4d94d09301325d4ff39aa6af2650919"
         },
         {
@@ -933,7 +933,7 @@
             "description": "Roof base textures (24 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.roof-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.roof-0.7.spkg",
             "sha256": "a8ded338415a43e890436c7434bc89b6c2f1860fe583edea182a8158274c22df"
         },
         {
@@ -944,7 +944,7 @@
             "description": "Roofs base textures (50 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.roofs-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.roofs-0.7.spkg",
             "sha256": "32fb9f477f3b47726f4db5ba9b422106b87712fe32c1ce6e414461c762369397"
         },
         {
@@ -955,7 +955,7 @@
             "description": "Rough base textures (4 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.rough-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.rough-0.7.spkg",
             "sha256": "c72c23efae36984510ed706a07e7aaab58bf8dcb4cfb0177d423c192c896e6ec"
         },
         {
@@ -966,7 +966,7 @@
             "description": "Route 66 base textures (10 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.route_66-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.route_66-0.7.spkg",
             "sha256": "e6549685b94fa0198416dfb7b864cac04dc22a1d616a0dec1666be41fb574c94"
         },
         {
@@ -977,7 +977,7 @@
             "description": "Rubber base textures (4 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.rubber-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.rubber-0.7.spkg",
             "sha256": "509fe9f06f8f06a56fa6e3ba8c9fc33cc6f94c11fbf4e9449cf1dbd05dd17176"
         },
         {
@@ -988,7 +988,7 @@
             "description": "Rust base textures (24 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.rust-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.rust-0.7.spkg",
             "sha256": "d14139d151179c0df1ace2d4c8fddb519c419c285f807715fcfdc3fd9a5b8bca"
         },
         {
@@ -999,7 +999,7 @@
             "description": "Sand base textures (1 texture).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.sand-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.sand-0.7.spkg",
             "sha256": "22c8cdb41b26b3dcbcc0da5647cdfe41e71b3df74dc93d5a503321fc18b2e6d2"
         },
         {
@@ -1010,7 +1010,7 @@
             "description": "Sand2 base textures (1 texture).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.sand2-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.sand2-0.7.spkg",
             "sha256": "bcdaa1854bd92f09361da3afba1af1bb324dd5233b75b1464f8b75e3ae8e4fd5"
         },
         {
@@ -1021,7 +1021,7 @@
             "description": "SandRiple base textures (10 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.sandriple-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.sandriple-0.7.spkg",
             "sha256": "7fd3160eb2bcc0b9a025ab3d15d751b92efa3663a5f4f0a14f960a2417d8c572"
         },
         {
@@ -1032,7 +1032,7 @@
             "description": "Simple Sky base textures (12 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.simple_sky-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.simple_sky-0.7.spkg",
             "sha256": "3d9abf86369bc405ffe5c556518479937b52bfbc77eb2a759ce8beba2adb7ed2"
         },
         {
@@ -1043,7 +1043,7 @@
             "description": "special base textures (3 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.special-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.special-0.7.spkg",
             "sha256": "818072b69b9505e310089e207c5497b9ad7a89a6c4fef6c824dacc7fd44b49e9"
         },
         {
@@ -1054,7 +1054,7 @@
             "description": "Starfields base textures (8 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.starfields-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.starfields-0.7.spkg",
             "sha256": "2136e4bf5155aca458042ec2db037acfec976334370098abe1902462beccd138"
         },
         {
@@ -1065,7 +1065,7 @@
             "description": "Stone base textures (39 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.stone-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.stone-0.7.spkg",
             "sha256": "432d962fc2e748dae3072654084d1bc8d67c4b284e15cc579fd3b2321e1cb39d"
         },
         {
@@ -1076,7 +1076,7 @@
             "description": "Stone2 base textures (24 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.stone2-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.stone2-0.7.spkg",
             "sha256": "bdd9a62f8d8ed64ab71ed7892caa0b31746f7908a3a272e518435084b081c92f"
         },
         {
@@ -1087,7 +1087,7 @@
             "description": "Stone3 base textures (10 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.stone3-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.stone3-0.7.spkg",
             "sha256": "e99056b13e17f807cf58398303bdba9042cf0241a305eb4db44c07820166fa4d"
         },
         {
@@ -1098,7 +1098,7 @@
             "description": "Stone4 base textures (17 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.stone4-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.stone4-0.7.spkg",
             "sha256": "8bb66604c4a79fe939948f9c90432584b7f3ea8d0fee830bf377ea9ed17f86c0"
         },
         {
@@ -1109,7 +1109,7 @@
             "description": "SwissCheese base textures (5 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.swisscheese-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.swisscheese-0.7.spkg",
             "sha256": "4e584f64e0a4b1fc543d6d361da0255b530b4e930dffa175176a84e506c43a11"
         },
         {
@@ -1120,7 +1120,7 @@
             "description": "Terrain base textures (24 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.terrain-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.terrain-0.7.spkg",
             "sha256": "591f961cecd88619407f9c4857246f334955cded06e1096ac6dd67a510a17369"
         },
         {
@@ -1131,7 +1131,7 @@
             "description": "Thatch base textures (2 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.thatch-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.thatch-0.7.spkg",
             "sha256": "6b63619d4ba456b6ca340ca15664b3b4da19481d318f37e90d6f06cf753341c0"
         },
         {
@@ -1142,7 +1142,7 @@
             "description": "ThatchRoofs base textures (4 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.thatchroofs-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.thatchroofs-0.7.spkg",
             "sha256": "82a15ffba275e0f8c6947c10a86ceed494646b7994c0d0a2fa3fb30af21cf301"
         },
         {
@@ -1153,7 +1153,7 @@
             "description": "Tile base textures (59 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.tile-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.tile-0.7.spkg",
             "sha256": "0c615b56f042d118d4d9a85bfd77d127a6e3f81a4adca4c02d350d636fa0454a"
         },
         {
@@ -1164,7 +1164,7 @@
             "description": "Tile2 base textures (22 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.tile2-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.tile2-0.7.spkg",
             "sha256": "d01a0dda2796d3577a4a8a3857636a1923a9180383959839d38c3fdf24730be0"
         },
         {
@@ -1175,7 +1175,7 @@
             "description": "Tile3 base textures (8 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.tile3-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.tile3-0.7.spkg",
             "sha256": "25b78aa9d579ae39144edd63ddd5ea98271a9c8343c5dc0a2187b72d7d70190b"
         },
         {
@@ -1186,7 +1186,7 @@
             "description": "Tile4 base textures (7 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.tile4-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.tile4-0.7.spkg",
             "sha256": "69ee75b7fa2eca6d86eb6bb7e9649b42118e25cada562fc410d31253ed01a125"
         },
         {
@@ -1197,7 +1197,7 @@
             "description": "Trees base textures (8 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.trees-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.trees-0.7.spkg",
             "sha256": "e33f2c55ed6d6f95d15d540db83ec03c4cf70b636b55c7ef7d9a1ddf0fbb56d8"
         },
         {
@@ -1208,7 +1208,7 @@
             "description": "TVSignalLost base textures (10 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.tvsignallost-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.tvsignallost-0.7.spkg",
             "sha256": "eecb41a3d9dd7b879d427f1d098d965f775a786eb34ef445c1c8e7b39e2973c2"
         },
         {
@@ -1219,7 +1219,7 @@
             "description": "vintage clay tile base textures (10 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.vintage_clay_tile-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.vintage_clay_tile-0.7.spkg",
             "sha256": "2a30d2a8709c3704006a199a03e9ad4ccea4de59ad4b69bc4688d20fd22bc493"
         },
         {
@@ -1230,7 +1230,7 @@
             "description": "Wall base textures (24 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.wall-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.wall-0.7.spkg",
             "sha256": "56d17845ea898a11098be5f22574cbc829db43e19b78355843db0596256d803c"
         },
         {
@@ -1241,7 +1241,7 @@
             "description": "Wall2 base textures (11 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.wall2-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.wall2-0.7.spkg",
             "sha256": "2acfcf45458d3dc2a968ad90bdc1c933ea1e362bd1907a0710ae9ed0ad8b2c3d"
         },
         {
@@ -1252,7 +1252,7 @@
             "description": "Water base textures (1 texture).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.water-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.water-0.7.spkg",
             "sha256": "006ae1d03d792989aa309c8f0de8b0e794737f568cd8c4e477cca0f2ed9eb917"
         },
         {
@@ -1263,7 +1263,7 @@
             "description": "Weave base textures (24 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.weave-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.weave-0.7.spkg",
             "sha256": "7870742eec2f4b26a6f37a1db05806e5e87c62e84a2a7194c3d3a1b1d7d326d0"
         },
         {
@@ -1274,7 +1274,7 @@
             "description": "WhiteRoofs base textures (8 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.whiteroofs-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.whiteroofs-0.7.spkg",
             "sha256": "b19cb55ce5bd59ef7ddbf83ceacf71791c86957d9454c39be7330d988741c8ff"
         },
         {
@@ -1285,7 +1285,7 @@
             "description": "WispySky base textures (12 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.wispysky-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.wispysky-0.7.spkg",
             "sha256": "0e3eeb3e784753fd4490293cd7f0e58347593b9082c26b901a049e0ebe43d063"
         },
         {
@@ -1296,7 +1296,7 @@
             "description": "Wood base textures (58 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.wood-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.wood-0.7.spkg",
             "sha256": "c6491fce8cdc5955f466e88de8ceafcfad6523e6efb764eebb826a5c560ec89f"
         },
         {
@@ -1307,7 +1307,7 @@
             "description": "Wood2 base textures (20 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.wood2-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.wood2-0.7.spkg",
             "sha256": "8f16c5b947eab5e511522f39fa5d0153d1a91244ffd875f92cf6ed146a464ce6"
         },
         {
@@ -1318,7 +1318,7 @@
             "description": "Wood3 base textures (6 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.wood3-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.wood3-0.7.spkg",
             "sha256": "cfcda46169bd6bc5d94d86aa85a8fc709cbf0aa9dc9d33e589cf83595b7208a2"
         },
         {
@@ -1329,7 +1329,7 @@
             "description": "WoodBoards base textures (16 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.woodboards-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.woodboards-0.7.spkg",
             "sha256": "a429c69e6b88f1ed3e7106207fa69f07b54f55b72b9b3492f406f92a0811819e"
         },
         {
@@ -1340,7 +1340,7 @@
             "description": "WoodFortress base textures (20 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.woodfortress-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.woodfortress-0.7.spkg",
             "sha256": "b0d2132eee14f1cde07a104ed3cfb20b166250ab5db9f6fe5ec619dd6068aee5"
         },
         {
@@ -1351,7 +1351,7 @@
             "description": "WoodPlain base textures (16 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.woodplain-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.woodplain-0.7.spkg",
             "sha256": "e352c7814744b898e44e056631add0536c91e4149c055ff1057cff8c34c65a7f"
         },
         {
@@ -1362,7 +1362,7 @@
             "description": "Woven base textures (24 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.woven-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.woven-0.7.spkg",
             "sha256": "c806cf82fd625157d84bc7901570a6baf489761b5e132c4a118aa97f017c7980"
         },
         {
@@ -1373,7 +1373,7 @@
             "description": "YellowRoofs base textures (8 textures).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "packages/gg.sunaba.basetxt.yellowroofs-0.7.spkg",
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.basetxt.yellowroofs-0.7.spkg",
             "sha256": "5f43af2badbd1ec74f250f99581adaaa9b44c77d049eadf842ab3c011bf50393"
         }
     ]

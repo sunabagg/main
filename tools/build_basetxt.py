@@ -14,9 +14,17 @@ Builds are reproducible: entries are sorted and timestamped 1980-01-01, so
 rebuilding unchanged textures produces byte-identical packages.
 
 Usage:
-    python tools/build_basetxt.py [--basetxt PATH] [--out PATH]
+    python tools/build_basetxt.py [--basetxt PATH] [--out PATH] [--package-base-url URL]
 
-Defaults: --basetxt ../basetxt (next to this repository), --out the repository root.
+Defaults: --basetxt ../basetxt (next to this repository), --out the repository root,
+--package-base-url the GitHub LFS media URL of this repository (see below).
+
+Package URLs in index.json are --package-base-url + "packages/<file>". The packages are
+stored with Git LFS, which GitHub only serves from media.githubusercontent.com, while
+index.json (not in LFS) is only served from raw.githubusercontent.com. So the index is
+fetched from raw and lists absolute media URLs for the packages. Pass
+--package-base-url "" for paths relative to index.json, e.g. for a local copy or a
+server that serves both.
 """
 
 import argparse
@@ -28,6 +36,7 @@ import sys
 import zipfile
 
 ID_PREFIX = "gg.sunaba.basetxt."
+DEFAULT_PACKAGE_BASE_URL = "https://media.githubusercontent.com/media/sunabagg/main/main/"
 AUTHOR = "Sunaba"
 SPKG_FORMAT = 1
 FIXED_TIME = (1980, 1, 1, 0, 0, 0)
@@ -105,11 +114,17 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--basetxt", default=os.path.join(os.path.dirname(repo_root), "basetxt"))
     parser.add_argument("--out", default=repo_root)
+    parser.add_argument("--package-base-url", default=DEFAULT_PACKAGE_BASE_URL,
+                        help='prefix for package URLs in index.json; "" for relative paths')
     args = parser.parse_args()
 
     sproj_path = os.path.join(args.basetxt, "BaseTextures.sproj")
     with open(sproj_path, encoding="utf-8") as fh:
         version = str(json.load(fh)["version"])
+
+    base_url = args.package_base_url
+    if base_url and not base_url.endswith("/"):
+        base_url += "/"
 
     assets = os.path.join(args.basetxt, "assets")
     packages_dir = os.path.join(args.out, "packages")
@@ -146,7 +161,7 @@ def main():
         written.add(file_name)
 
         entry = {k: manifest[k] for k in ("id", "name", "type", "version", "description", "author", "dependencies")}
-        entry["url"] = "packages/" + file_name
+        entry["url"] = base_url + "packages/" + file_name
         entry["sha256"] = hashlib.sha256(spkg).hexdigest()
         entries.append(entry)
         print("built %s (%d textures, %.1f MB)" % (file_name, count, len(spkg) / 1e6))

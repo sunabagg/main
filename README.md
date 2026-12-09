@@ -10,16 +10,20 @@ tools/build_basetxt.py  builds the base texture packages from the basetxt projec
 
 ## Using it
 
-In Sunaba Desktop, open **Packages**, paste the URL (or local path) of `index.json` into
-**Repository index URL**, and click **Add Repository**. Package `url`s in the index are
-relative to `index.json`, so the repository works from any location.
-
-The `.spkg` files are stored with Git LFS. Plain "raw" GitHub URLs serve LFS pointer files,
-not the packages, so when hosting from GitHub use the media URL for the index:
+In Sunaba Desktop, open **Packages**, paste this into **Repository index URL**, and click
+**Add Repository**:
 
 ```
-https://media.githubusercontent.com/media/<owner>/<repo>/main/index.json
+https://raw.githubusercontent.com/sunabagg/main/main/index.json
 ```
+
+The `.spkg` files are stored with Git LFS, and GitHub splits them across two hosts:
+`raw.githubusercontent.com` serves `index.json` but only LFS pointer files for the
+packages, while `media.githubusercontent.com` serves the packages but not `index.json`.
+So the index is read from raw and lists each package by its absolute media URL.
+
+To use a local copy instead, rebuild with `--package-base-url ""` so package URLs are
+relative to `index.json`, then add the path of `index.json` as the repository.
 
 ## Base textures
 
@@ -34,7 +38,8 @@ To rebuild after changing basetxt (expects it checked out next to this repositor
 python tools/build_basetxt.py
 ```
 
-or point it elsewhere with `--basetxt PATH`. Builds are reproducible, so only changed texture
+or point it elsewhere with `--basetxt PATH`. Package URLs default to this repository's
+media URL (`--package-base-url`). Builds are reproducible, so only changed texture
 sets produce new package files. Packages from removed texture sets are deleted, and other
 packages listed in `index.json` are kept.
 
