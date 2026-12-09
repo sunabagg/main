@@ -29,8 +29,9 @@ relative to `index.json`, then add the path of `index.json` as the repository.
 
 Each texture set in [basetxt](https://github.com/sunabagg/basetxt) (`assets/<Name>/`) is its
 own library package, `gg.sunaba.basetxt.<name>`. The library inside each package is the same
-`.slib` Sunaba ships, with the same `rootUrl` (for example `brick://`), so existing references
-to those textures keep working.
+`.slib` Sunaba used to bundle, with the same `rootUrl` (for example `brick://`), so existing
+references to those textures keep working once the package is installed. `blockout` and
+`special` are still bundled with Sunaba as well.
 
 To rebuild after changing basetxt (expects it checked out next to this repository):
 
