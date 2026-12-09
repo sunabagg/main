@@ -1,0 +1,60 @@
+# Sunaba package repository
+
+A repository for the Sunaba package manager (the **Packages** tab in Sunaba Desktop).
+
+```
+index.json              the repository index: every package, its version and sha256
+packages/*.spkg         the packages
+tools/build_basetxt.py  builds the base texture packages from the basetxt project
+```
+
+## Using it
+
+In Sunaba Desktop, open **Packages**, paste the URL (or local path) of `index.json` into
+**Repository index URL**, and click **Add Repository**. Package `url`s in the index are
+relative to `index.json`, so the repository works from any location.
+
+The `.spkg` files are stored with Git LFS. Plain "raw" GitHub URLs serve LFS pointer files,
+not the packages, so when hosting from GitHub use the media URL for the index:
+
+```
+https://media.githubusercontent.com/media/<owner>/<repo>/main/index.json
+```
+
+## Base textures
+
+Each texture set in [basetxt](https://github.com/sunabagg/basetxt) (`assets/<Name>/`) is its
+own library package, `gg.sunaba.basetxt.<name>`. The library inside each package is the same
+`.slib` Sunaba ships, with the same `rootUrl` (for example `brick://`), so existing references
+to those textures keep working.
+
+To rebuild after changing basetxt (expects it checked out next to this repository):
+
+```
+python tools/build_basetxt.py
+```
+
+or point it elsewhere with `--basetxt PATH`. Builds are reproducible, so only changed texture
+sets produce new package files. Packages from removed texture sets are deleted, and other
+packages listed in `index.json` are kept.
+
+## Package format
+
+A `.spkg` is a zip archive with a `package.json` manifest and the app or library it names:
+
+```json
+{
+    "format": 1,
+    "id": "gg.sunaba.basetxt.brick",
+    "name": "Brick",
+    "type": "library",
+    "version": "0.7",
+    "description": "Brick base textures (20 textures).",
+    "author": "Sunaba",
+    "dependencies": [],
+    "payload": "library.slib"
+}
+```
+
+`type` is `app` (payload `.snb`), `library` or `plugin` (payload `.slib`). Sunaba Studio's
+"Sunaba package (.spkg)" publish template builds packages from a project.
