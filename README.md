@@ -3,9 +3,10 @@
 A repository for the Sunaba package manager (the **Packages** tab in Sunaba Desktop).
 
 ```
-index.json              the repository index: every package, its version and sha256
-packages/*.spkg         the packages
-tools/build_basetxt.py  builds the base texture packages from the basetxt project
+index.json                        the repository index: every package, its version and sha256
+packages/*.spkg                   the packages
+tools/build_basetxt.py            builds the base texture packages from the basetxt project
+tools/build_publishing_plugins.py builds the Studio publishing template plugin packages
 ```
 
 ## Using it
@@ -43,6 +44,25 @@ or point it elsewhere with `--basetxt PATH`. Package URLs default to this reposi
 media URL (`--package-base-url`). Builds are reproducible, so only changed texture
 sets produce new package files. Packages from removed texture sets are deleted, and other
 packages listed in `index.json` are kept.
+
+## Studio publishing templates
+
+Standalone platform publish templates for Sunaba Studio (`windows`, `macos`, `linux`, `web`),
+each packaged as a Studio plugin (`"type": "plugin"`) bundling its publish template and player
+archive(s):
+
+- `gg.sunaba.studio.publish.windows` — Windows (`x86_64`, `x86`, `arm64`)
+- `gg.sunaba.studio.publish.macos` — macOS (`universal`, `arm64`, `x86_64`)
+- `gg.sunaba.studio.publish.linux` — Linux (`x86_64`, `arm64`)
+- `gg.sunaba.studio.publish.web` — Web
+
+To rebuild from `publishingPlugins` (checked out next to this repository):
+
+```
+python tools/build_publishing_plugins.py
+```
+
+or point it elsewhere with `--plugins PATH`.
 
 ## Package format
 
