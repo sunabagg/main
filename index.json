@@ -1385,7 +1385,7 @@
             "author": "Sunaba",
             "dependencies": [],
             "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.studio.publish.linux-0.7.39.spkg",
-            "sha256": "3c7e7d268e93938d956f7c6fa7fc04b3adda1aaeda3638fdf612516f8105af6f"
+            "sha256": "7772788c8989da03e427be5f6e48e64fea216b6a00fae18a7b41a377c262e2dc"
         },
         {
             "id": "gg.sunaba.studio.publish.macos",
@@ -1396,7 +1396,7 @@
             "author": "Sunaba",
             "dependencies": [],
             "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.studio.publish.macos-0.7.39.spkg",
-            "sha256": "114b60726ab2dcbde4f0634711560927f85cfabf0dfefa7707c1a733be8dac1b"
+            "sha256": "c936ceec9edebb50459a8ab193d650a72ceb46dccf9828390f0561e0249270de"
         },
         {
             "id": "gg.sunaba.studio.publish.web",
@@ -1407,7 +1407,7 @@
             "author": "Sunaba",
             "dependencies": [],
             "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.studio.publish.web-0.7.39.spkg",
-            "sha256": "235860fb770a503bc6e422ac0bca04e311677ef0b25b1df8209dfe4208cedd7e"
+            "sha256": "539d7d76f15d78937cb59c07c18fb20adc7e17acb79d96b018d69db5c1d4b630"
         },
         {
             "id": "gg.sunaba.studio.publish.windows",
@@ -1418,7 +1418,7 @@
             "author": "Sunaba",
             "dependencies": [],
             "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.studio.publish.windows-0.7.39.spkg",
-            "sha256": "9c5e78d479e6ce2e1dcacdc6e24eb9ecb5c61a30a117cfeca2b4b91157a0286c"
+            "sha256": "f36b56de835143485e432a1ec799edc67cc05c55d2cf53c57f3910065fbeb8e0"
         }
     ]
 }
