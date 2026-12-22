@@ -1407,7 +1407,7 @@
             "author": "Sunaba",
             "dependencies": [],
             "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.studio.publish.web-0.7.40.spkg",
-            "sha256": "dadad1778705d1e284a4361ae5191996d3684614adab7b4c1e1d1d3da941e6a8"
+            "sha256": "23e1768e3d754e373c0fbe4634cafd33bc2ba99ae2806d94df3e3c961ac297c8"
         },
         {
             "id": "gg.sunaba.studio.publish.windows",
