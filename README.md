@@ -64,6 +64,11 @@ python tools/build_publishing_plugins.py
 
 or point it elsewhere with `--plugins PATH`.
 
+## Studio plugins
+
+- `gg.sunaba.studio.ambientcg` — AmbientCG: browse [ambientCG](https://ambientcg.com) and import its
+  materials from Studio's **Tools** menu. Built with Studio from the `sunaba-ambientcg` project.
+
 ## Package format
 
 A `.spkg` is a zip archive with a `package.json` manifest and the app or library it names:

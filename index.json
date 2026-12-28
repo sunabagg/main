@@ -1377,6 +1377,17 @@
             "sha256": "5f43af2badbd1ec74f250f99581adaaa9b44c77d049eadf842ab3c011bf50393"
         },
         {
+            "id": "gg.sunaba.studio.ambientcg",
+            "name": "AmbientCG",
+            "type": "plugin",
+            "version": "1.0",
+            "description": "Browse ambientCG and import its CC0 materials into your project from Sunaba Studio.",
+            "author": "Sunaba",
+            "dependencies": [],
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/dev/packages/gg.sunaba.studio.ambientcg-1.0.spkg",
+            "sha256": "2cbd12d07f01d2e16b81146480c4d0928c3bbdc81aa0a3df500981945340bb83"
+        },
+        {
             "id": "gg.sunaba.studio.publish.linux",
             "name": "Linux Publish Template",
             "type": "plugin",
