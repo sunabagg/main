@@ -1391,45 +1391,45 @@
             "id": "gg.sunaba.studio.publish.linux",
             "name": "Linux Publish Template",
             "type": "plugin",
-            "version": "0.7.40",
+            "version": "0.7.41",
             "description": "Linux publish template for Sunaba Studio (x86_64, arm64).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.studio.publish.linux-0.7.40.spkg",
-            "sha256": "d1904d516e87415cf2133bd58b8f74cfed52484506c603d701e721e3c8cecbf6"
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.studio.publish.linux-0.7.41.spkg",
+            "sha256": "13dc65a12a79da602555951b75262f91bac3e23621bcab95634ace9b7cf6b83d"
         },
         {
             "id": "gg.sunaba.studio.publish.macos",
             "name": "macOS Publish Template",
             "type": "plugin",
-            "version": "0.7.40",
+            "version": "0.7.41",
             "description": "macOS publish template for Sunaba Studio (universal, arm64, x86_64).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.studio.publish.macos-0.7.40.spkg",
-            "sha256": "7c602755b86706d8550ae7ff0021b7075ab6194199fc9e915d7cfb0e0682cd30"
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.studio.publish.macos-0.7.41.spkg",
+            "sha256": "8e14521a763feb1fc558301fb42a8d81c809012f553f930bcb24eee231ebc486"
         },
         {
             "id": "gg.sunaba.studio.publish.web",
             "name": "Web Publish Template",
             "type": "plugin",
-            "version": "0.7.40",
+            "version": "0.7.41",
             "description": "Web publish template for Sunaba Studio.",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.studio.publish.web-0.7.40.spkg",
-            "sha256": "23e1768e3d754e373c0fbe4634cafd33bc2ba99ae2806d94df3e3c961ac297c8"
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.studio.publish.web-0.7.41.spkg",
+            "sha256": "965c1b5f1da4d4d4a9e3deec9ca4559ccd0fde40d0d24abd26f3b7b7c8265d28"
         },
         {
             "id": "gg.sunaba.studio.publish.windows",
             "name": "Windows Publish Template",
             "type": "plugin",
-            "version": "0.7.40",
+            "version": "0.7.41",
             "description": "Windows publish template for Sunaba Studio (x86_64, x86, arm64).",
             "author": "Sunaba",
             "dependencies": [],
-            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.studio.publish.windows-0.7.40.spkg",
-            "sha256": "2a4ea113993b0338d9931e599aa54868a79e9e56a4a97c1c8dad2ccbf8f2bbd1"
+            "url": "https://media.githubusercontent.com/media/sunabagg/main/main/packages/gg.sunaba.studio.publish.windows-0.7.41.spkg",
+            "sha256": "1f4af8a9bfdeebe619ae306d99bc670e4c05bcd443c26c5e9432ba9346e3fab9"
         }
     ]
 }
